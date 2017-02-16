@@ -15,6 +15,7 @@ Icons are taken from Font Awesome
 ### Props allowed:
 * **onClick**: `onClick=` function that runs when the button is clicked
 * **icon**: `icon=` the name of the font-awesome icon for the button (optional)
+* An option to make the button bigger or wider? tbd
 
 ##Navbar
 * Defines the main navbar used in the app
