@@ -2,6 +2,7 @@
 
 ##Text
 ### Props allowed:
+* **className**: a class defined in styles.css
 * **color**: one of {`black`,`white`}
 * **size**: `font-size=`number 
 * **tag**: `tag="p"` (optional)
@@ -13,6 +14,7 @@ Icons are taken from Font Awesome
 
 ##Buttons
 ### Props allowed:
+* **className**: a class defined in styles.css
 * **onClick**: `onClick=` function that runs when the button is clicked
 * **icon**: `icon=` the name of the font-awesome icon for the button (optional)
 * **color**: one of {`purple`} (add more as more buttons needed)
