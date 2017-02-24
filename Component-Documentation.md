@@ -20,6 +20,13 @@ Icons are taken from Font Awesome
 * **color**: one of {`purple`} (add more as more buttons needed)
 * An option to make the button bigger or wider? tbd
 
+##TextInput
+### Props allowed:
+* **className**: a class defined in styles.css
+* **width**
+* **height**
+* **placeholder**
+
 ##Navbar
 * Defines the main navbar used in the app
 
