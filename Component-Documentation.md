@@ -30,6 +30,11 @@ Icons are taken from Font Awesome
 ##Navbar
 * Defines the main navbar used in the app
 
+##HorizontalLine
+### Props allowed:
+* **className**: a class defined in styles.css
+* **width**
+
 #Instructions for adding to documentation:
 * Add the component to the list
 * Document allowed prop types and how to use them
