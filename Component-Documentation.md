@@ -34,6 +34,9 @@ Icons are taken from Font Awesome
 ### Props allowed:
 * **className**: a class defined in styles.css
 * **width**
+* **margin-bottom**
+* **margin-top**
+* **color**: just {'black'} for now (leave blank for default light gray)
 
 #Instructions for adding to documentation:
 * Add the component to the list
